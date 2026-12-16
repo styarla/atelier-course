@@ -1,37 +1,849 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atelier / Accessory Design Studio</title><style>
-:root{--paper:#f8f6f0;--white:#fffdf8;--ink:#252b26;--muted:#666b60;--line:#dedfd5;--green:#344c40;--sage:#dce6d5;--pink:#efd9d3;--lav:#e7def0;--gold:#eee1bd}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 system-ui,-apple-system,sans-serif}button,input,textarea,select{font:inherit}button,a,input,textarea{outline-offset:4px}button{cursor:pointer}a{color:#345345}h1,h2,h3,p{margin:0}h1,h2,.serif{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.035em}h1{font-size:clamp(38px,5vw,69px);line-height:1.02}h2{font-size:35px;line-height:1.15}h3{font-size:17px;line-height:1.35}small,.muted{color:var(--muted)}.eyebrow{font-size:11px;font-weight:700;letter-spacing:.17em;text-transform:uppercase}.shell{display:grid;grid-template-columns:250px minmax(0,1fr);min-height:100vh}.side{background:#f0f0e8;border-right:1px solid var(--line);height:100vh;position:sticky;top:0;padding:29px 18px;display:flex;flex-direction:column;gap:25px}.brand{font:italic 36px Georgia;letter-spacing:-3px;padding:0 10px}.brand span{display:block;font:10px system-ui;letter-spacing:.17em;text-transform:uppercase;margin-top:9px}.nav{display:grid;gap:5px}.nav button{border:0;text-align:left;background:transparent;color:var(--muted);padding:11px 10px;border-radius:7px;display:flex;gap:10px;align-items:center}.nav button:hover,.nav button.active{background:#dce5d8;color:var(--green);font-weight:650}.nav .num{font:12px Georgia;min-width:23px}.sidefoot{margin-top:auto;padding:12px 10px}.bar{height:7px;background:#dfe1d8;border-radius:10px;overflow:hidden}.bar>i{height:100%;display:block;background:var(--green);width:0;transition:width .25s}.main{max-width:1240px;width:100%;margin:auto;padding:32px 44px 65px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px;gap:12px}.pill{border:1px solid var(--line);border-radius:30px;padding:5px 11px;font-size:11px;white-space:nowrap}.hero{background:var(--sage);border-radius:13px;display:grid;grid-template-columns:1.25fr 1fr;min-height:335px;overflow:hidden}.hero-copy{padding:37px 32px;display:flex;flex-direction:column;align-items:flex-start;gap:17px;justify-content:center}.hero-copy p{max-width:440px}.hero-art{display:flex;align-items:center;justify-content:center;min-height:220px;background:#d4e0cd}.btn{border:0;border-radius:6px;background:var(--green);color:white;padding:11px 17px;font-weight:650;font-size:13px;text-decoration:none;display:inline-block}.btn:hover{background:#243c30}.secondary{background:transparent;border:1px solid #a2ad9e;color:var(--green)}.secondary:hover{background:#e1e9dc}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:19px 0 32px}.card{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:20px}.stats strong{display:block;font:30px Georgia;margin-top:4px}.section{margin-top:32px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:14px}.week-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.week-card{padding:0;overflow:hidden;display:flex;flex-direction:column}.tile{height:108px;padding:17px 21px;display:flex;justify-content:space-between;align-items:center}.tile .number{font:54px Georgia;line-height:1;opacity:.8}.tile svg{width:100px;height:84px}.week-inner{padding:20px;display:grid;gap:9px;flex:1}.week-inner .btn{justify-self:start}.module-head{padding:30px;border-radius:10px;display:flex;justify-content:space-between;gap:20px;align-items:center}.module-head h1{font-size:clamp(34px,4vw,53px);max-width:650px}.module-head .number{font:90px Georgia;opacity:.55}.module-head p{margin-top:14px;max-width:650px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:15px}.lesson{border-bottom:1px solid var(--line);padding:14px 0;display:flex;align-items:flex-start;gap:13px}.lesson:last-child{border:0;padding-bottom:0}.lesson:first-child{padding-top:0}.lesson b{display:block}.lesson .time{margin-left:auto;white-space:nowrap;font-size:12px;color:var(--muted)}.resource{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line)}.resource:last-child{border:0}.resource a{font-weight:650;text-decoration:none}.resource a:hover{text-decoration:underline}.type{font-size:10px;letter-spacing:.07em;text-transform:uppercase;border:1px solid var(--line);padding:3px 6px;border-radius:4px;white-space:nowrap}.resource p{font-size:13px;color:var(--muted);margin-top:3px}.assignment{margin-bottom:12px}.assignment h3{margin-bottom:8px}.assignment p{margin-bottom:9px}.assignment .deliver{font-size:13px;padding:9px 12px;background:#f0f1e9;border-radius:5px}.check{display:flex;align-items:flex-start;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer}.check:last-child{border:0}.check input{width:18px;height:18px;accent-color:var(--green);flex-shrink:0;margin-top:3px}.check:has(input:checked) span{color:var(--muted);text-decoration:line-through}textarea{width:100%;min-height:125px;border:1px solid var(--line);background:#faf9f4;border-radius:6px;padding:12px;resize:vertical;color:var(--ink)}.note-status{font-size:12px;color:var(--muted);margin-top:5px}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;border-bottom:1px solid var(--line);padding:10px 9px}th{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.05em}.calc-fields{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.field{display:grid;gap:4px;font-size:12px}.field input,input[type=search],select{width:100%;border:1px solid var(--line);background:#faf9f4;border-radius:5px;padding:9px;color:var(--ink)}.results{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}.result{background:#e7ede2;padding:13px;border-radius:7px}.result strong{display:block;font:25px Georgia}.score-row{display:grid;grid-template-columns:1fr 110px;align-items:center;gap:15px;padding:9px 0;border-bottom:1px solid var(--line)}.score-row input{width:100%;accent-color:var(--green)}.searchrow{display:flex;gap:10px;margin:18px 0}.searchrow input{flex:1}.searchrow select{width:150px}.foot{border-top:1px solid var(--line);margin-top:40px;padding-top:16px;font-size:12px;color:var(--muted)}.tag{display:inline-block;background:#f0f0e8;padding:3px 8px;border-radius:4px;font-size:11px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.list{padding-left:21px;margin:8px 0}.list li{margin-bottom:6px}.sr{position:absolute;left:-9999px}.mobile{display:none}@media(max-width:850px){.shell{grid-template-columns:190px minmax(0,1fr)}.side{padding:20px 10px}.main{padding:23px}.hero{grid-template-columns:1fr}.hero-art{min-height:160px}.hero-art svg{max-height:210px}.grid2{grid-template-columns:1fr}.calc-fields,.results{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.shell{display:block}.side{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:12px;gap:10px}.brand{font-size:29px}.brand span{display:none}.nav{display:flex;overflow:auto;gap:3px;padding-bottom:4px}.nav button{white-space:nowrap;font-size:12px;padding:8px}.sidefoot{display:none}.main{padding:18px 14px 40px}.top{margin-bottom:13px}.hero-copy{padding:27px 21px}.week-grid{grid-template-columns:1fr}.stats{gap:7px}.stats .card{padding:12px}.stats strong{font-size:24px}.stats small{font-size:11px}.module-head{padding:20px}.module-head .number{font-size:53px}.searchrow{flex-direction:column}.searchrow select{width:100%}.section-head{align-items:start}.section-head h2{font-size:29px}}@media print{.side,.top,.actions,.btn{display:none!important}.shell{display:block}.main{padding:0}.card,.assignment{break-inside:avoid}body{background:white}}
-</style></head><body><div class="shell"><aside class="side"><div class="brand">atelier<span>Independent design studio</span></div><nav class="nav" aria-label="Course navigation" id="nav"></nav><div class="sidefoot"><div class="eyebrow">Your studio progress</div><div class="bar" style="margin:10px 0"><i id="sidebar"></i></div><small id="sideprogress">0% complete</small></div></aside><main class="main" id="main"></main></div>
-<script>
-const weeks=[
-{title:'Find your design language',short:'Design foundations',color:'#dce6d5',theme:'Research & trend forecasting',question:'How do cultural influences, consumer needs and inspiration become desirable accessories?',intro:'Explore fashion history, the visual language of objects and emerging trends. Establish a distinctive direction for your own accessory collection.',output:'Collection concept and mood board',hours:'10',objectives:['Recognize accessory categories and the relationship between form and function.','Apply color, proportion, texture, balance and repetition.','Distinguish short-lived fads from larger trends.','Define a target customer and translate research into an original collection concept.'],lessons:[['History of accessories','Explore fashion archives and compare historical and contemporary objects.','1.5 h'],['Design principles','Deconstruct five accessories by form, function and aesthetic.','1.5 h'],['Trend forecasting','Identify three patterns across culture, fashion and consumer behavior.','2 h'],['Consumer research','Profile a customer and compare three competing brands.','2 h'],['Concept development','Build a mood board and collection narrative.','3 h']],resources:[['Pockets to Purses: Fashion + Function','Museum at FIT','Study how bags and pockets have evolved alongside practical needs.','https://exhibitions.fitnyc.edu/pockets-to-purses/','Read'],['Communicating Fashion: Trend Research and Forecasting','University of Minnesota','Read chapters 1, 2 and 7; trend research, aesthetic response and forecasting tools.','https://open.lib.umn.edu/communicatingfashion/','OER'],['Concept Development & Mood Boards','Zoe Hong','Watch the concept development and mood board tutorial (about 29 min).','https://www.youtube.com/watch?v=qUEIBiJby9A','Video'],['Fashion History Timeline','FIT','Explore accessory references across fashion eras.','https://fashionhistory.fitnyc.edu/','Read'],['Open Access Collection','The Met','Find historical objects and public-domain visual references.','https://www.metmuseum.org/hubs/open-access','Archive']],assignments:[['1A · Accessory research journal','Choose five accessories from different brands or historical periods. Draw each object and annotate form, function, material, construction, aesthetic, intended customer and differentiation.','Five illustrated research pages.'],['1B · Trend & consumer research','Identify three trends using multiple independent references for each. Compare three competitors and build a customer profile with lifestyle, needs, shopping behavior and price expectations.','Three trend cards, competitor comparison and one customer profile.'],['1C · Collection mood board','Gather 10–15 images, five colors, four material references and three descriptive keywords. Write a short narrative tying everything together.','One mood board and a 100-word design brief.']],checks:['Five accessory research pages','Three documented fashion trends','Three competitor analyses','Target customer profile','Collection mood board and narrative'],prompt:'What visual patterns did you notice? Which direction feels original and why?'
-},
-{title:'Make ideas tangible',short:'Design & prototyping',color:'#efd9d3',theme:'Materials & construction',question:'How can a two-dimensional idea become a functional, three-dimensional product?',intro:'Learn accessory anatomy, materials, sketching and technical representation. Make and test your first physical prototype.',output:'Three designs and a tested prototype',hours:'10',objectives:['Draw accessory silhouettes and technical views.','Compare fibers, textiles, trims and hardware.','Create a simple bill of materials and technical specification.','Prototype, test and iterate a physical object.'],lessons:[['Accessory anatomy','Take apart or examine an existing accessory and map its components.','1 h'],['Sketching and rendering','Generate 15 thumbnails and select three final designs.','2 h'],['Material exploration','Build a library of eight to ten samples.','1.5 h'],['Technical design','Draw front, side and back views; add dimensions and construction notes.','2 h'],['Construction','Build, test and revise a prototype.','3.5 h']],resources:[['Learning About Fabrics 1','Zoe Hong','Introduction to fibers and fabrics (about 31 min).','https://www.youtube.com/watch?v=-B4tfduOQ7w','Video'],['Technical Apparel Design','FIT Library','Explore technical specifications, patternmaking and sewing references.','https://fitnyc.libguides.com/technicaldesign_patternmaking','Read'],['Textile Research Lab videos','Pratt Institute','Short videos introducing textiles, fibers and material research.','https://textileresearchlab.pratt.edu/videos','Video'],['Make an upcycled bag','Victoria and Albert Museum / Clara Chu','Follow a designer’s process using everyday recycled materials.','https://www.youtube.com/watch?v=9VxrzFzECRU','Video'],['Accessory design sketching tutorials','YouTube search','Choose a tutorial specific to handbags, jewelry or charms; practice technical views.','https://www.youtube.com/results?search_query=accessory+design+handbag+technical+sketching+tutorial','Search'],['Materials library','Textile Exchange','Compare fiber choices and sourcing considerations.','https://textileexchange.org/materials/','Read']],assignments:[['2A · Material swatch library','Collect 8–10 samples from craft supplies, scraps or existing objects. Test flexibility, weight, texture, durability, cleaning and ease of construction. Document limitations.','Physical or digital swatch book.'],['2B · Accessory concept development','Create 15 quick sketches, narrow to five and select three based on originality, feasibility, function and customer fit.','15 thumbnails and three developed illustrations.'],['2C · Tech packs and prototype','For each design, specify dimensions, front/back/side views, material, hardware, colors, construction and bill of materials. Build one design in paper, fabric, yarn, beads or clay; observe 2–3 people using it and iterate.','Three tech packs, one physical prototype and test notes.']],checks:['Material swatch library','15 initial concept sketches','Three final accessory designs','Three basic tech packs','One physical prototype','Prototype testing and iteration notes'],prompt:'What did your material tests reveal? What changed after someone used the prototype?'
-},
-{title:'Design for the market',short:'Merchandising strategy',color:'#e7def0',theme:'Branding, buying & pricing',question:'How can a creative collection become commercially viable?',intro:'Develop a brand position, product assortment, sourcing plan and pricing strategy. Think like a merchandiser and retail buyer.',output:'Commercial collection and merchandise plan',hours:'9.5',objectives:['Understand the merchandising and retail lifecycle.','Define brand positioning and product hierarchy.','Plan assortment breadth, depth and SKU quantities.','Calculate unit cost, markup, gross margin and retail price.'],lessons:[['Merchandising fundamentals','Compare product assortment and customer appeal.','1.5 h'],['Brand identity','Develop positioning, personality and a consistent visual system.','2 h'],['Assortment planning','Create a line sheet with entry, core and hero products.','2 h'],['Retail mathematics','Calculate costs, prices and target margins.','2 h'],['Sourcing and buying','Estimate quantities and document suppliers and risks.','2 h']],resources:[['Retail Management','Lumen Learning','Modules 4, 11 and 12: consumer behavior, merchandise management and retail pricing.','https://courses.lumenlearning.com/wm-retailmanagement/','OER'],['Merchandise Assortment Options','Lumen Learning','Understand assortment breadth, depth and product performance.','https://courses.lumenlearning.com/wm-retailmanagement/chapter/merchandise-assortment-options/','OER'],['Cost-oriented pricing equations','Lumen Learning','Find the pricing equations lesson in Module 12.','https://courses.lumenlearning.com/wm-retailmanagement/chapter/course-contents-at-a-glance/','OER'],['Pricing Strategies','Lumen Learning','Compare pricing objectives and approaches.','https://courses.lumenlearning.com/wm-retailmanagement/chapter/pricing-examples-and-pricing-objectives/','OER'],['Assortment planning','Shopify','Explore practical assortment planning in retail.','https://www.shopify.com/enterprise/blog/assortment-planning','Read']],assignments:[['3A · Brand case studies','Compare three brands, such as BAGGU, Jellycat and Coach. Examine products, prices, audience, packaging, photography, storytelling and distribution. Identify one useful strategy per brand.','Three brand case studies.'],['3B · Brand identity','Define name, tagline, purpose, audience, positioning, visual identity, personality, recurring motifs, product architecture and voice.','Mini brand guidelines.'],['3C · Merchandise assortment','Create a collection line sheet and inventory plan. Assign entry/core/hero roles, SKU codes, colorways, quantities and prices. Explain your choices and potential sourcing risks.','Line sheet and assortment spreadsheet.'],['3D · Retail mathematics','Calculate materials, labor, hardware, packaging and other unit costs for every product. Compare three competing products and justify pricing with the calculator below.','Costing and pricing spreadsheet.']],checks:['Three brand case studies','Mini brand guidelines','Product collection line sheet','Assortment and inventory plan','Product costing and pricing spreadsheet'],prompt:'Which product anchors your brand? How does your pricing reflect both customer value and costs?'
-},
-{title:'Stage your collection',short:'Visual merchandising',color:'#eee1bd',theme:'Packaging & creative direction',question:'How does presentation influence how customers experience a product?',intro:'Design an intentional retail experience, packaging and launch campaign. Translate your collection into a portfolio-ready presentation.',output:'Brand launch concept and portfolio',hours:'10',objectives:['Apply visual merchandising and product placement principles.','Design packaging for function, branding and responsible material use.','Plan a physical and digital retail experience.','Style and photograph products for a cohesive campaign.'],lessons:[['Visual merchandising','Audit three retail displays or online storefronts.','1.5 h'],['Packaging','Design and prototype product packaging.','2 h'],['Spatial retail design','Create a pop-up layout and display mockup.','2 h'],['Creative direction','Style and photograph your prototype.','2 h'],['Digital merchandising','Build a collection landing page and product detail page.','2.5 h']],resources:[['Retail Management, Module 13','Lumen Learning','Read Retail Image: Layout and Visual Merchandising.','https://courses.lumenlearning.com/wm-retailmanagement/','OER'],['Visual Merchandising: Tips, Types & Examples','Shopify','Study display principles and cross-merchandising.','https://www.shopify.com/blog/visual-merchandising','Read'],['Taking product photographs','Shopify Help Center','Learn lighting, backgrounds, framing and smartphone photography.','https://help.shopify.com/en/manual/products/product-media/product-photography','Read'],['Visual merchandising displays','YouTube search','Explore practical craft-market and boutique display demonstrations.','https://www.youtube.com/results?search_query=visual+merchandising+retail+display+principles','Search']],assignments:[['4A · Retail audit','Compare three stores by hierarchy, lighting, grouping, signage, product density, customer movement and storytelling. Sketch layouts or photograph where permitted.','Three retail audits and three design takeaways.'],['4B · Packaging system','Design a tag, backing card or container, thank-you note, protection and care instructions as needed. Minimize unnecessary material and test the unboxing experience.','Packaging prototype and visual system.'],['4C · Pop-up shop','Create a top-down planogram, front-view sketch and cardboard or digital mockup. Use focal points, repetition, verticality, negative space, accessible placement and cross-merchandising.','Planogram and display mockup.'],['4D · Photoshoot and online storefront','Create an art direction board. Shoot a hero, clean e-commerce image, material detail, in-use photo and editorial image. Design collection and product detail pages in Figma.','Five original photos and a digital storefront concept.']],checks:['Three retail visual audits','Packaging design system','Pop-up shop planogram','Physical or digital retail display mockup','Five original product photographs','Digital storefront concept'],prompt:'What story does your retail presentation tell? Which display decisions are most effective and why?'}];
-const criteria=[['Research and concept development',15],['Creativity and originality',15],['Technical design skills',15],['Materials and prototyping',15],['Commercial and merchandising strategy',15],['Visual merchandising and branding',15],['Portfolio presentation',10]];
-const cap=['Introduction: brand concept and challenge','Research: consumer, trends and competitors','Creative direction: mood board, palette and textures','Design development: sketches and iterations','Material development: swatches and experiments','Final collection: illustrations and technical drawings','Prototyping: physical prototype and testing insights','Merchandise strategy: assortment, pricing and positioning','Visual merchandising: packaging and pop-up shop','Campaign: photographs and digital storefront','Reflection: learning and future opportunities'];
-const defaults={checks:{},notes:{},scores:Array(7).fill(0),cost:[4,3,1.5,1,.5,24,60],cap:{}};let state;try{state={...defaults,...JSON.parse(localStorage.getItem('atelier-course-v1')||'{}')}}catch{state={...defaults}};let storageOK=true;function save(){try{localStorage.setItem('atelier-course-v1',JSON.stringify(state))}catch{storageOK=false}updateProgress()};const $=s=>document.querySelector(s);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const completed=i=>weeks[i].checks.filter((_,j)=>state.checks[i+'-'+j]).length;const total=weeks.reduce((s,w)=>s+w.checks.length,0);const done=()=>weeks.reduce((s,w,i)=>s+completed(i),0);const percent=()=>Math.round(done()/total*100);const navs=[['home','⌂','Overview'],...weeks.map((w,i)=>['week'+i,'0'+(i+1),w.short]),['library','↗','Resource library'],['capstone','✳','Final portfolio']];
-function art(i){let a=['<path d="M18 58 Q18 21 53 21 Q88 21 88 58" fill="none" stroke="#344c40" stroke-width="3"/><rect x="10" y="47" width="86" height="47" rx="8" fill="#faf5e9" stroke="#344c40" stroke-width="2"/><path d="M10 62 H96 M53 47 V94" stroke="#344c40" stroke-dasharray="3 3"/>','<rect x="14" y="30" width="61" height="68" rx="4" fill="#fff8ee" stroke="#704c49" transform="rotate(-12 44 64)"/><rect x="38" y="16" width="56" height="73" rx="4" fill="#e1a9a1" stroke="#704c49" transform="rotate(13 66 52)"/><path d="M50 25 L80 85 M46 40 L75 95 M65 19 L91 69" stroke="#fff8ee" stroke-width="2"/>','<rect x="13" y="25" width="83" height="67" rx="5" fill="#faf7ef" stroke="#665575"/><path d="M26 77 V59 H39 V77 M46 77 V45 H59 V77 M66 77 V33 H79 V77" fill="#ad98c5" stroke="#665575"/><path d="M25 82 H84" stroke="#665575"/>','<path d="M12 44 H98 V94 H12Z M7 44 L22 22 H87 L103 44" fill="#faf6e7" stroke="#836d3c" stroke-width="2"/><path d="M20 44 V94 M89 44 V94 M30 69 H80 M30 79 H80" stroke="#836d3c"/><rect x="42" y="51" width="25" height="18" rx="4" fill="#d0ad67"/>'][i];return `<svg viewBox="0 0 110 110" aria-hidden="true">${a}</svg>`}
-function heroArt(){return `<svg viewBox="0 0 370 320" width="100%" aria-hidden="true"><defs><pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#879c82" opacity=".55"/></pattern></defs><rect width="370" height="320" fill="url(#dots)"/><g transform="rotate(-10 170 146)"><rect x="71" y="46" width="206" height="218" rx="4" fill="#f8f3e5" stroke="#a3ae91"/><path d="M96 79H250 M96 89H175" stroke="#9ea58e"/><path d="M120 149 Q122 98 172 98 Q222 98 224 149" fill="none" stroke="#314d3d" stroke-width="9"/><path d="M107 143 H237 L250 225 Q250 239 236 239 H108 Q94 239 95 225Z" fill="#a9baa1" stroke="#314d3d" stroke-width="2"/><path d="M110 158H234 M116 229H228" stroke="#314d3d" stroke-dasharray="4 4"/><rect x="158" y="187" width="30" height="15" rx="2" fill="#d8c38e" stroke="#314d3d"/></g><g transform="rotate(13 285 212)"><rect x="253" y="135" width="70" height="126" rx="4" fill="#ead5ce" stroke="#a5887e"/><circle cx="288" cy="149" r="7" fill="none" stroke="#9c7867" stroke-width="3"/><path d="M288 158V180" stroke="#9c7867" stroke-width="2"/><g fill="#b39ac4" stroke="#846f91"><circle cx="288" cy="189" r="10"/><circle cx="278" cy="199" r="10"/><circle cx="298" cy="199" r="10"/><circle cx="283" cy="210" r="10"/><circle cx="294" cy="210" r="10"/></g><circle cx="288" cy="201" r="7" fill="#edcc86"/></g><g transform="rotate(8 66 238)"><rect x="37" y="191" width="51" height="84" fill="#eee3bd" stroke="#a48e63"/><path d="M45 199H80 M45 207H80 M45 215H80 M45 223H80 M45 231H80 M45 239H80 M45 247H80 M45 255H80 M45 263H80" stroke="#b9a16e"/></g><path d="M310 52 l4 13 13 4-13 4-4 13-4-13-13-4 13-4Z" fill="#f7f0d9"/><text x="185" y="297" text-anchor="middle" font-size="10" letter-spacing="3" fill="#435844">CONCEPT → COLLECTION</text></svg>`}
-function progressHTML(i){return `<div class="bar"><i style="width:${Math.round(completed(i)/weeks[i].checks.length*100)}%"></i></div><small>${completed(i)} of ${weeks[i].checks.length} deliverables</small>`}
-function updateProgress(){ $('#sidebar').style.width=percent()+'%';$('#sideprogress').textContent=percent()+'% complete · '+done()+'/'+total;document.querySelectorAll('[data-progress]').forEach(el=>el.innerHTML=progressHTML(+el.dataset.progress));if($('#overall'))$('#overall').textContent=percent()+'%';if($('#done'))$('#done').textContent=done()+'/'+total;}
-function res(r){return `<div class="resource"><span class="type">${r[4]}</span><div><a href="${esc(r[3])}" target="_blank" rel="noopener noreferrer">${esc(r[0])} ↗</a><small> · ${esc(r[1])}</small><p>${esc(r[2])}</p></div></div>`}
-function frame(content){return `<div class="top"><span class="eyebrow">Accessory design / Merchandising</span><span class="pill">Self-paced · 4 weeks</span></div>${content}<footer class="foot">Atelier is an independent learning course inspired by published FIT and SCAD curricula, not an affiliated or accredited program. External resources require internet access; assignments and tools work locally. ${storageOK?'Progress is saved in this browser when local storage is available.':'Browser storage is unavailable; export your progress before closing.'}</footer>`}
-function home(){let next=weeks.findIndex((w,i)=>completed(i)<w.checks.length);if(next<0)next=3;return frame(`<section class="hero"><div class="hero-copy"><span class="eyebrow">A four-week creative practice</span><h1>From little things<br>to big ideas.</h1><p>Learn to design, make and merchandise a thoughtful accessory collection, one studio session at a time.</p><button class="btn" onclick="go('week${next}')">${done()?'Continue learning':'Begin your studio'} →</button></div><div class="hero-art">${heroArt()}</div></section><div class="stats"><div class="card"><small>Overall progress</small><strong id="overall">${percent()}%</strong></div><div class="card"><small>Deliverables complete</small><strong id="done">${done()}/${total}</strong></div><div class="card"><small>Weekly study time</small><strong>9–10h</strong></div></div><div class="section-head"><div><div class="eyebrow">The curriculum</div><h2>Your four-week roadmap</h2></div></div><div class="week-grid">${weeks.map((w,i)=>`<article class="card week-card"><div class="tile" style="background:${w.color}"><span class="number">0${i+1}</span>${art(i)}</div><div class="week-inner"><span class="eyebrow">${w.theme}</span><h3 class="serif" style="font-size:25px">${w.title}</h3><p class="muted">${w.output}</p><div data-progress="${i}">${progressHTML(i)}</div><button class="btn secondary" onclick="go('week${i}')">Open week ${i+1} →</button></div></article>`).join('')}</div><section class="section grid2"><div class="card"><h3>Inspired by fashion school</h3><p class="muted" style="margin:8px 0">FIT: design, construction, and accessory business development. SCAD: sketching, handbag development, retail buying and visual communication.</p><p><a target="_blank" rel="noopener" href="https://catalog.fitnyc.edu/undergraduate/majors/baccalaureatedegreeprograms/footwearandaccessoriesdesignmajor/">FIT accessory design curriculum ↗</a></p><p><a target="_blank" rel="noopener" href="https://catalog.scad.edu/school-fashion/accessory-design/accessory-design-bfa/">SCAD accessory design curriculum ↗</a></p><p><a target="_blank" rel="noopener" href="https://www.scad.edu/academics/programs/fashion-marketing-and-management/degrees/bfa">SCAD fashion marketing curriculum ↗</a></p></div><div class="card"><h3>Your studio kit</h3><p class="muted" style="margin:8px 0">Sketchbook, pencils, fabric scraps, felt, beads or yarn, scissors, thread, measuring tape, cardboard and a smartphone. Use Figma or Inkscape for drawings, Sheets for planning and Blender if desired.</p><p><b>Suggested budget: $0–50.</b> Reuse materials where possible; no industrial equipment is required.</p></div></section><div class="section card"><h3>Final challenge: your own capsule collection</h3><p>Design three to five coordinated accessories, prototype at least one, create a brand and present the products in a 15–25 page portfolio.</p><div class="actions"><button class="btn" onclick="go('capstone')">Explore final project →</button><button class="btn secondary" onclick="exportProgress()">Export studio progress</button><label class="btn secondary" style="cursor:pointer">Import progress<input type="file" accept="application/json,.json" onchange="importProgress(this)" hidden></label></div></div>`)}
-function checklist(i){return weeks[i].checks.map((t,j)=>`<label class="check"><input type="checkbox" ${state.checks[i+'-'+j]?'checked':''} onchange="state.checks['${i}-${j}']=this.checked;save()"><span>${esc(t)}</span></label>`).join('')}
-function module(i){let w=weeks[i];return frame(`<section class="module-head" style="background:${w.color}"><div><span class="eyebrow">Week 0${i+1} · ${w.theme} · ${w.hours} hours</span><h1>${w.title}</h1><p>${w.intro}</p></div><span class="number" aria-hidden="true">0${i+1}</span></section><section class="section card"><div class="eyebrow">Essential question</div><h2 style="font-size:27px;margin:8px 0 15px">${w.question}</h2><h3>Learning objectives</h3><ul class="list">${w.objectives.map(x=>`<li>${x}</li>`).join('')}</ul></section><div class="section grid2"><section><div class="section-head"><h2>Study plan</h2></div><div class="card">${w.lessons.map((l,j)=>`<div class="lesson"><span class="tag">0${j+1}</span><div><b>${l[0]}</b><small>${l[1]}</small></div><span class="time">${l[2]}</span></div>`).join('')}</div></section><section><div class="section-head"><h2>Learning library</h2></div><div class="card">${w.resources.map(res).join('')}</div></section></div><section class="section"><div class="section-head"><h2>Studio assignments</h2><span class="pill">Hands-on practice</span></div>${w.assignments.map(a=>`<article class="card assignment"><h3>${a[0]}</h3><p>${a[1]}</p><div class="deliver"><b>Deliverable:</b> ${a[2]}</div></article>`).join('')}</section>${i===1?tech():i===2?merch()+calculator():i===3?displayGuide():''}<section class="section grid2"><div class="card"><h3>Submission checklist</h3><div style="margin:12px 0" data-progress="${i}">${progressHTML(i)}</div>${checklist(i)}</div><div class="card"><h3>Studio journal</h3><p class="muted" style="margin:8px 0">${w.prompt}</p><label class="sr" for="journal">Week ${i+1} notes</label><textarea id="journal" placeholder="Capture your observations, ideas and next steps…" oninput="state.notes[${i}]=this.value;save();$('#saved').textContent=storageOK?'Saved locally':'Storage unavailable — export progress'">${esc(state.notes[i]||'')}</textarea><div id="saved" class="note-status">Your notes are private to this browser.</div></div></section><div class="actions"><button class="btn secondary" onclick="go('${i?'week'+(i-1):'home'}')">← ${i?'Previous week':'Overview'}</button><button class="btn" onclick="go('${i===3?'capstone':'week'+(i+1)}')">${i===3?'Final portfolio':'Next week'} →</button></div>`)}
-function tech(){return `<section class="section card"><h2 style="font-size:28px">Reference: a simple tech pack</h2><div class="grid2" style="margin-top:15px"><svg viewBox="0 0 320 190" width="100%" aria-label="Technical illustration of a zippered utility pouch"><rect x="55" y="44" width="180" height="112" rx="16" fill="#e7def0" stroke="#6f627d" stroke-width="2"/><rect x="62" y="51" width="166" height="98" rx="12" fill="none" stroke="#6f627d" stroke-dasharray="4 4"/><path d="M65 64H225" stroke="#6f627d" stroke-width="5"/><path d="M79 64v16" stroke="#a38a54" stroke-width="5"/><circle cx="247" cy="85" r="10" fill="none" stroke="#a38a54" stroke-width="3"/><path d="M55 35V23H235V35 M45 44H31V156H45" fill="none" stroke="#62685f"/><g fill="#454b42" font-size="11"><text x="145" y="17" text-anchor="middle">100 mm</text><text x="24" y="102" transform="rotate(-90 24 102)" text-anchor="middle">70 mm</text><text x="145" y="179" text-anchor="middle">Front view • illustrative</text><text x="253" y="68">Ring</text></g></svg><div><table><tr><th>Field</th><th>Example</th></tr><tr><td>SKU</td><td>ACC-001</td></tr><tr><td>Dimensions</td><td>100 × 70 × 25 mm</td></tr><tr><td>Outer / lining</td><td>Cotton canvas / cotton</td></tr><tr><td>Hardware</td><td>Zipper, metal key ring</td></tr><tr><td>Color</td><td>Soft lavender</td></tr></table><small>Also include back and side views, seam details, pattern pieces and a bill of materials.</small></div></div></section>`}
-function merch(){return `<section class="section card"><h2 style="font-size:28px">Reference: assortment planning</h2><p class="muted" style="margin:8px 0">Example capsule with entry, core and hero products. Each sellable color variant is a separate SKU.</p><div class="tablewrap"><table><thead><tr><th>Product</th><th>Role</th><th>Colorways / SKUs</th><th>Units</th><th>Price</th></tr></thead><tbody><tr><td>Bag charm</td><td>Entry</td><td>3</td><td>30</td><td>$12</td></tr><tr><td>Mini pouch</td><td>Core</td><td>2</td><td>20</td><td>$24</td></tr><tr><td>Signature bag</td><td>Hero</td><td>2</td><td>10</td><td>$48</td></tr><tr><td>Total</td><td></td><td>7</td><td>60</td><td>—</td></tr></tbody></table></div></section>`}
-function calculator(){let labels=['Materials ($)','Labor ($)','Hardware ($)','Packaging ($)','Other unit cost ($)','Selling price ($)','Target gross margin (%)'];return `<section class="section card"><div class="eyebrow">Interactive studio tool</div><h2 style="font-size:29px;margin:6px 0 16px">Costing & pricing calculator</h2><div class="calc-fields">${labels.map((x,i)=>`<label class="field">${x}<input type="number" min="0" ${i===6?'max="95" step="1"':'step="0.01"'} value="${esc(state.cost[i])}" oninput="state.cost[${i}]=Math.max(0,${i===6?'Math.min(95,Number(this.value)||0)':'Number(this.value)||0'});save();calc()"></label>`).join('')}</div><div class="results" id="results" aria-live="polite"></div><p class="muted" style="margin-top:12px;font-size:12px">Gross profit excludes business overhead, marketing, transaction fees and other expenses. Use these estimates to compare scenarios, not as net profit.</p></section>`}
-const usd=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD'});function calc(){if(!$('#results'))return;let c=state.cost.slice(0,5).reduce((s,n)=>s+Number(n),0),p=Number(state.cost[5]),g=p-c,m=Number(state.cost[6]);$('#results').innerHTML=[['Unit cost',usd(c)],['Gross profit',usd(g)],['Gross margin',p>0?(g/p*100).toFixed(1)+'%':'—'],['Markup on cost',c>0?(g/c*100).toFixed(1)+'%':'—'],['Target selling price',usd(c/(1-m/100))]].map(x=>`<div class="result"><small>${x[0]}</small><strong>${x[1]}</strong></div>`).join('')}
-function displayGuide(){return `<section class="section card"><h2 style="font-size:28px">Reference: tabletop display</h2><div class="grid2" style="margin-top:12px"><svg viewBox="0 0 320 210" width="100%" aria-label="Top-down layout: hero product in center, entry products left, core products right, checkout at front"><rect x="15" y="12" width="290" height="180" rx="5" fill="#f2ead6" stroke="#b3a385"/><g font-size="11" fill="#37483d" text-anchor="middle"><rect x="95" y="22" width="130" height="25" rx="3" fill="#c8d4bf"/><text x="160" y="39">Brand signage</text><rect x="105" y="58" width="110" height="78" rx="5" fill="#d8c5e5"/><text x="160" y="99">Hero product</text><rect x="25" y="58" width="68" height="78" rx="4" fill="#efd9d3"/><text x="59" y="100">Entry</text><rect x="227" y="58" width="68" height="78" rx="4" fill="#dce6d5"/><text x="261" y="100">Core</text><rect x="104" y="147" width="112" height="32" rx="4" fill="#fffdf8"/><text x="160" y="167">Story / pricing</text><rect x="235" y="149" width="60" height="30" rx="4" fill="#e7def0"/><text x="265" y="168">Checkout</text><text x="160" y="207">Customer approach ↑</text></g></svg><ul class="list"><li>Focal point: highlight the signature product.</li><li>Hierarchy and verticality: vary display heights.</li><li>Repetition: echo colors and motifs.</li><li>Cross-merchandising: group complementary products.</li><li>Negative space: avoid clutter.</li><li>Accessibility: keep products and prices visible and reachable.</li></ul></div></section>`}
-function library(){return frame(`<div class="eyebrow">Read · Watch · Explore</div><h1 style="font-size:49px;margin:9px 0">Resource library</h1><p class="muted">Free-to-access academic readings, museum archives, tutorials and industry guides. OER indicates open educational resources; search links let you choose a category-specific tutorial.</p><div class="searchrow"><input type="search" aria-label="Search resources" placeholder="Search resources or sources…" oninput="filterLibrary()" id="search"><select id="filter" aria-label="Resource type" onchange="filterLibrary()"><option value="">All types</option>${['Read','OER','Video','Archive','Search'].map(t=>`<option>${t}</option>`).join('')}</select></div><div id="resourceList"></div>`)}
-function filterLibrary(){let q=($('#search')?.value||'').toLowerCase(),t=$('#filter')?.value||'';$('#resourceList').innerHTML=weeks.map((w,i)=>{let r=w.resources.filter(a=>(!t||a[4]===t)&&a.join(' ').toLowerCase().includes(q));return r.length?`<section class="card" style="margin-bottom:12px"><h3>Week ${i+1} · ${w.short}</h3>${r.map(res).join('')}</section>`:''}).join('')||'<p>No matching resources.</p>'}
-function capstone(){return frame(`<div class="eyebrow">Capstone / Final presentation</div><h1 style="font-size:51px;margin:9px 0">Your first collection.</h1><p>Present your three-to-five-product capsule to an imaginary retail buyer or creative director. Aim for a 15–25 page lookbook, at least one physical prototype and a commercial presentation.</p><section class="section grid2">${[['Everyday Whimsy','Playful bag charms, crochet accessories and tactile objects.','#efd9d3'],['Functional Living','Modular pouches, organizers and everyday utility accessories.','#dce6d5'],['Botanical Stories','Nature-inspired jewelry, hair accessories and decorative objects.','#e7def0'],['Reimagined Materials','Accessories made from discarded textiles and repurposed objects.','#eee1bd']].map(a=>`<div class="card" style="background:${a[2]}"><h3 class="serif" style="font-size:25px">${a[0]}</h3><p>${a[1]}</p></div>`).join('')}</section><section class="section card"><h2 style="font-size:29px">Portfolio chapter checklist</h2>${cap.map((c,i)=>`<label class="check"><input type="checkbox" ${state.cap[i]?'checked':''} onchange="state.cap[${i}]=this.checked;save()"><span>${String(i+1).padStart(2,'0')} · ${c}</span></label>`).join('')}</section><section class="section card"><div class="eyebrow">Studio critique</div><h2 style="font-size:29px;margin:6px 0">Self-assessment</h2><p class="muted">0 = not assessed; 1 = needs significant work; 5 = excellent. Score each criterion using the slider.</p><div class="result" style="margin:14px 0"><small>Weighted score</small><strong id="score"></strong><small id="scorestatus"></small></div>${criteria.map((c,i)=>`<div class="score-row"><label for="s${i}">${c[0]} <small>(${c[1]}%)</small></label><div><input id="s${i}" type="range" min="0" max="5" step="1" value="${state.scores[i]}" oninput="state.scores[${i}]=Number(this.value);save();score();$('#sv${i}').textContent=this.value+'/5'"><small id="sv${i}">${state.scores[i]}/5</small></div></div>`).join('')}<div class="actions"><button class="btn secondary" onclick="state.scores=Array(7).fill(0);save();render()">Reset assessment</button><button class="btn" onclick="exportProgress()">Export progress & notes</button></div></section>`)}
-function score(){if(!$('#score'))return;let n=criteria.reduce((s,c,i)=>s+c[1]*state.scores[i]/5,0);$('#score').textContent=n.toFixed(0)+' / 100';$('#scorestatus').textContent=state.scores.includes(0)?'Assessment incomplete':n>=90?'Excellent':n>=80?'Very good':n>=70?'Good — refine selected areas':n>=60?'Developing':'Further practice needed'}
-function exportProgress(){let b=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='atelier-studio-progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
-async function importProgress(input){try{let x=JSON.parse(await input.files[0].text());if(!x||typeof x.checks!=='object'||!Array.isArray(x.scores)||x.scores.length!==7||!Array.isArray(x.cost)||x.cost.length!==7)throw Error();state={...defaults,checks:Object.fromEntries(Object.entries(x.checks).filter(([k,v])=>/^\d-\d$/.test(k)&&typeof v==='boolean')),notes:Object.fromEntries(Object.entries(x.notes||{}).filter(([k,v])=>/^\d$/.test(k)&&typeof v==='string')),scores:x.scores.map(v=>Math.max(0,Math.min(5,Number(v)||0))),cost:x.cost.map((v,i)=>Math.max(0,Math.min(i===6?95:1e9,Number(v)||0))),cap:Object.fromEntries(Object.entries(x.cap||{}).filter(([k,v])=>/^\d+$/.test(k)&&typeof v==='boolean'))};save();render();alert('Progress imported.')}catch{alert('Could not import this file. Choose an Atelier progress JSON export.')}}
-function go(p){if(location.hash.slice(1)===p){render();window.scrollTo(0,0)}else location.hash=p}function render(){let p=location.hash.slice(1)||'home';if(!navs.some(n=>n[0]===p))p='home';$('#nav').innerHTML=navs.map(n=>`<button class="${n[0]===p?'active':''}" ${n[0]===p?'aria-current="page"':''} onclick="go('${n[0]}')"><span class="num">${n[1]}</span>${n[2]}</button>`).join('');$('#main').innerHTML=p==='home'?home():p==='library'?library():p==='capstone'?capstone():module(Number(p.slice(4)));updateProgress();if(p==='library')filterLibrary();calc();score();window.scrollTo(0,0)}window.addEventListener('hashchange',render);render();
-</script></body></html>
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Atelier / Practical Accessory Design Studio · Lab Edition</title>
+    <style>
+        :root {
+            --paper: #f8f6f0;
+            --white: #fffdf8;
+            --ink: #252b26;
+            --muted: #666b60;
+            --line: #dedfd5;
+            --green: #344c40;
+            --sage: #dce6d5;
+            --pink: #efd9d3;
+            --lav: #e7def0;
+            --gold: #eee1bd
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: var(--paper);
+            color: var(--ink);
+            font: 15px/1.6 system-ui, -apple-system, sans-serif
+        }
+
+        button,
+        input,
+        textarea,
+        select {
+            font: inherit
+        }
+
+        button,
+        a,
+        input,
+        textarea {
+            outline-offset: 4px
+        }
+
+        button {
+            cursor: pointer
+        }
+
+        a {
+            color: #345345
+        }
+
+        h1,
+        h2,
+        h3,
+        p {
+            margin: 0
+        }
+
+        h1,
+        h2,
+        .serif {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-weight: 400;
+            letter-spacing: -.035em
+        }
+
+        h1 {
+            font-size: clamp(38px, 5vw, 69px);
+            line-height: 1.02
+        }
+
+        h2 {
+            font-size: 35px;
+            line-height: 1.15
+        }
+
+        h3 {
+            font-size: 17px;
+            line-height: 1.35
+        }
+
+        small,
+        .muted {
+            color: var(--muted)
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: .17em;
+            text-transform: uppercase
+        }
+
+        .shell {
+            display: grid;
+            grid-template-columns: 250px minmax(0, 1fr);
+            min-height: 100vh
+        }
+
+        .side {
+            background: #f0f0e8;
+            border-right: 1px solid var(--line);
+            height: 100vh;
+            position: sticky;
+            top: 0;
+            padding: 29px 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 25px
+        }
+
+        .brand {
+            font: italic 36px Georgia;
+            letter-spacing: -3px;
+            padding: 0 10px
+        }
+
+        .brand span {
+            display: block;
+            font: 10px system-ui;
+            letter-spacing: .17em;
+            text-transform: uppercase;
+            margin-top: 9px
+        }
+
+        .nav {
+            display: grid;
+            gap: 5px
+        }
+
+        .nav button {
+            border: 0;
+            text-align: left;
+            background: transparent;
+            color: var(--muted);
+            padding: 11px 10px;
+            border-radius: 7px;
+            display: flex;
+            gap: 10px;
+            align-items: center
+        }
+
+        .nav button:hover,
+        .nav button.active {
+            background: #dce5d8;
+            color: var(--green);
+            font-weight: 650
+        }
+
+        .nav .num {
+            font: 12px Georgia;
+            min-width: 23px
+        }
+
+        .sidefoot {
+            margin-top: auto;
+            padding: 12px 10px
+        }
+
+        .bar {
+            height: 7px;
+            background: #dfe1d8;
+            border-radius: 10px;
+            overflow: hidden
+        }
+
+        .bar>i {
+            height: 100%;
+            display: block;
+            background: var(--green);
+            width: 0;
+            transition: width .25s
+        }
+
+        .main {
+            max-width: 1240px;
+            width: 100%;
+            margin: auto;
+            padding: 32px 44px 65px
+        }
+
+        .top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
+            gap: 12px
+        }
+
+        .pill {
+            border: 1px solid var(--line);
+            border-radius: 30px;
+            padding: 5px 11px;
+            font-size: 11px;
+            white-space: nowrap
+        }
+
+        .hero {
+            background: var(--sage);
+            border-radius: 13px;
+            display: grid;
+            grid-template-columns: 1.25fr 1fr;
+            min-height: 335px;
+            overflow: hidden
+        }
+
+        .hero-copy {
+            padding: 37px 32px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 17px;
+            justify-content: center
+        }
+
+        .hero-copy p {
+            max-width: 440px
+        }
+
+        .hero-art {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 220px;
+            background: #d4e0cd
+        }
+
+        .btn {
+            border: 0;
+            border-radius: 6px;
+            background: var(--green);
+            color: white;
+            padding: 11px 17px;
+            font-weight: 650;
+            font-size: 13px;
+            text-decoration: none;
+            display: inline-block
+        }
+
+        .btn:hover {
+            background: #243c30
+        }
+
+        .secondary {
+            background: transparent;
+            border: 1px solid #a2ad9e;
+            color: var(--green)
+        }
+
+        .secondary:hover {
+            background: #e1e9dc
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 13px;
+            margin: 19px 0 32px
+        }
+
+        .card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            padding: 20px
+        }
+
+        .stats strong {
+            display: block;
+            font: 30px Georgia;
+            margin-top: 4px
+        }
+
+        .section {
+            margin-top: 32px
+        }
+
+        .section-head {
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            gap: 15px;
+            margin-bottom: 14px
+        }
+
+        .week-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px
+        }
+
+        .week-card {
+            padding: 0;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column
+        }
+
+        .tile {
+            height: 108px;
+            padding: 17px 21px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center
+        }
+
+        .tile .number {
+            font: 54px Georgia;
+            line-height: 1;
+            opacity: .8
+        }
+
+        .tile svg {
+            width: 100px;
+            height: 84px
+        }
+
+        .week-inner {
+            padding: 20px;
+            display: grid;
+            gap: 9px;
+            flex: 1
+        }
+
+        .week-inner .btn {
+            justify-self: start
+        }
+
+        .module-head {
+            padding: 30px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            align-items: center
+        }
+
+        .module-head h1 {
+            font-size: clamp(34px, 4vw, 53px);
+            max-width: 650px
+        }
+
+        .module-head .number {
+            font: 90px Georgia;
+            opacity: .55
+        }
+
+        .module-head p {
+            margin-top: 14px;
+            max-width: 650px
+        }
+
+        .grid2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px
+        }
+
+        .lesson {
+            border-bottom: 1px solid var(--line);
+            padding: 14px 0;
+            display: flex;
+            align-items: flex-start;
+            gap: 13px
+        }
+
+        .lesson:last-child {
+            border: 0;
+            padding-bottom: 0
+        }
+
+        .lesson:first-child {
+            padding-top: 0
+        }
+
+        .lesson b {
+            display: block
+        }
+
+        .lesson .time {
+            margin-left: auto;
+            white-space: nowrap;
+            font-size: 12px;
+            color: var(--muted)
+        }
+
+        .resource {
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+            padding: 14px 0;
+            border-bottom: 1px solid var(--line)
+        }
+
+        .resource:last-child {
+            border: 0
+        }
+
+        .resource a {
+            font-weight: 650;
+            text-decoration: none
+        }
+
+        .resource a:hover {
+            text-decoration: underline
+        }
+
+        .type {
+            font-size: 10px;
+            letter-spacing: .07em;
+            text-transform: uppercase;
+            border: 1px solid var(--line);
+            padding: 3px 6px;
+            border-radius: 4px;
+            white-space: nowrap
+        }
+
+        .resource p {
+            font-size: 13px;
+            color: var(--muted);
+            margin-top: 3px
+        }
+
+        .assignment {
+            margin-bottom: 12px
+        }
+
+        .assignment h3 {
+            margin-bottom: 8px
+        }
+
+        .assignment p {
+            margin-bottom: 9px
+        }
+
+        .assignment .deliver {
+            font-size: 13px;
+            padding: 9px 12px;
+            background: #f0f1e9;
+            border-radius: 5px
+        }
+
+        .check {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 10px 0;
+            border-bottom: 1px solid var(--line);
+            cursor: pointer
+        }
+
+        .check:last-child {
+            border: 0
+        }
+
+        .check input {
+            width: 18px;
+            height: 18px;
+            accent-color: var(--green);
+            flex-shrink: 0;
+            margin-top: 3px
+        }
+
+        .check:has(input:checked) span {
+            color: var(--muted);
+            text-decoration: line-through
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 125px;
+            border: 1px solid var(--line);
+            background: #faf9f4;
+            border-radius: 6px;
+            padding: 12px;
+            resize: vertical;
+            color: var(--ink)
+        }
+
+        .note-status {
+            font-size: 12px;
+            color: var(--muted);
+            margin-top: 5px
+        }
+
+        .tablewrap {
+            overflow-x: auto
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            font-size: 13px
+        }
+
+        th,
+        td {
+            text-align: left;
+            border-bottom: 1px solid var(--line);
+            padding: 10px 9px
+        }
+
+        th {
+            color: var(--muted);
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: .05em
+        }
+
+        .calc-fields {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px
+        }
+
+        .field {
+            display: grid;
+            gap: 4px;
+            font-size: 12px
+        }
+
+        .field input,
+        input[type=search],
+        select {
+            width: 100%;
+            border: 1px solid var(--line);
+            background: #faf9f4;
+            border-radius: 5px;
+            padding: 9px;
+            color: var(--ink)
+        }
+
+        .results {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-top: 16px
+        }
+
+        .result {
+            background: #e7ede2;
+            padding: 13px;
+            border-radius: 7px
+        }
+
+        .result strong {
+            display: block;
+            font: 25px Georgia
+        }
+
+        .score-row {
+            display: grid;
+            grid-template-columns: 1fr 110px;
+            align-items: center;
+            gap: 15px;
+            padding: 9px 0;
+            border-bottom: 1px solid var(--line)
+        }
+
+        .score-row input {
+            width: 100%;
+            accent-color: var(--green)
+        }
+
+        .searchrow {
+            display: flex;
+            gap: 10px;
+            margin: 18px 0
+        }
+
+        .searchrow input {
+            flex: 1
+        }
+
+        .searchrow select {
+            width: 150px
+        }
+
+        .foot {
+            border-top: 1px solid var(--line);
+            margin-top: 40px;
+            padding-top: 16px;
+            font-size: 12px;
+            color: var(--muted)
+        }
+
+        .tag {
+            display: inline-block;
+            background: #f0f0e8;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 11px
+        }
+
+        .actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 20px
+        }
+
+        .list {
+            padding-left: 21px;
+            margin: 8px 0
+        }
+
+        .list li {
+            margin-bottom: 6px
+        }
+
+        .sr {
+            position: absolute;
+            left: -9999px
+        }
+
+        .mobile {
+            display: none
+        }
+
+        @media(max-width:850px) {
+            .shell {
+                grid-template-columns: 190px minmax(0, 1fr)
+            }
+
+            .side {
+                padding: 20px 10px
+            }
+
+            .main {
+                padding: 23px
+            }
+
+            .hero {
+                grid-template-columns: 1fr
+            }
+
+            .hero-art {
+                min-height: 160px
+            }
+
+            .hero-art svg {
+                max-height: 210px
+            }
+
+            .grid2 {
+                grid-template-columns: 1fr
+            }
+
+            .calc-fields,
+            .results {
+                grid-template-columns: repeat(2, 1fr)
+            }
+        }
+
+        @media(max-width:620px) {
+            .shell {
+                display: block
+            }
+
+            .side {
+                position: static;
+                height: auto;
+                border-right: 0;
+                border-bottom: 1px solid var(--line);
+                padding: 12px;
+                gap: 10px
+            }
+
+            .brand {
+                font-size: 29px
+            }
+
+            .brand span {
+                display: none
+            }
+
+            .nav {
+                display: flex;
+                overflow: auto;
+                gap: 3px;
+                padding-bottom: 4px
+            }
+
+            .nav button {
+                white-space: nowrap;
+                font-size: 12px;
+                padding: 8px
+            }
+
+            .sidefoot {
+                display: none
+            }
+
+            .main {
+                padding: 18px 14px 40px
+            }
+
+            .top {
+                margin-bottom: 13px
+            }
+
+            .hero-copy {
+                padding: 27px 21px
+            }
+
+            .week-grid {
+                grid-template-columns: 1fr
+            }
+
+            .stats {
+                gap: 7px
+            }
+
+            .stats .card {
+                padding: 12px
+            }
+
+            .stats strong {
+                font-size: 24px
+            }
+
+            .stats small {
+                font-size: 11px
+            }
+
+            .module-head {
+                padding: 20px
+            }
+
+            .module-head .number {
+                font-size: 53px
+            }
+
+            .searchrow {
+                flex-direction: column
+            }
+
+            .searchrow select {
+                width: 100%
+            }
+
+            .section-head {
+                align-items: start
+            }
+
+            .section-head h2 {
+                font-size: 29px
+            }
+        }
+
+        @media print {
+
+            .side,
+            .top,
+            .actions,
+            .btn {
+                display: none !important
+            }
+
+            .shell {
+                display: block
+            }
+
+            .main {
+                padding: 0
+            }
+
+            .card,
+            .assignment {
+                break-inside: avoid
+            }
+
+            body {
+                background: white
+            }
+        }
+
+        .labsteps {
+            padding-left: 22px;
+            margin: 12px 0;
+            display: grid;
+            gap: 8px
+        }
+
+        .labsteps li::marker {
+            font-weight: 700;
+            color: var(--green)
+        }
+
+        .labcriteria {
+            margin-top: 10px;
+            padding: 10px 12px;
+            border: 1px dashed #aebca9;
+            border-radius: 6px;
+            font-size: 13px
+        }
+
+        .assignment .muted {
+            margin-top: 8px
+        }
+    </style>
+</head>
+
+<body>
+    <div class="shell">
+        <aside class="side">
+            <div class="brand">atelier<span>Independent design studio</span></div>
+            <nav class="nav" aria-label="Course navigation" id="nav"></nav>
+            <div class="sidefoot">
+                <div class="eyebrow">Your studio progress</div>
+                <div class="bar" style="margin:10px 0"><i id="sidebar"></i></div><small id="sideprogress">0%
+                    complete</small>
+            </div>
+        </aside>
+        <main class="main" id="main"></main>
+    </div>
+    <script>
+        const weeks = [{ "title": "Build your design language", "short": "Design foundations", "color": "#dce6d5", "theme": "Form, color & function", "question": "How do visual and functional design principles shape a useful accessory?", "intro": "Learn through composition drills, color studies and full-scale paper models. Turn one design brief into a coordinated capsule of three accessories.", "output": "Design experiments, concept sketches and a selected capsule", "hours": "10", "objectives": ["Apply shape, scale, proportion, balance, rhythm, contrast and unity.", "Use hue, value, saturation and texture intentionally.", "Evaluate affordances, ergonomics, accessibility and constraints.", "Select concepts using evidence rather than aesthetic preference alone."], "lessons": [["Visual grammar", "Read the design fundamentals and complete composition lab.", "2 h"], ["Color and texture", "Experiment with palettes and material combinations.", "2 h"], ["Form and function", "Measure an object and test paper forms at full scale.", "2 h"], ["Concept generation", "Sketch alternatives and compare them using a decision matrix.", "2 h"], ["Studio critique", "Refine three coherent products and write the brief.", "2 h"]], "resources": [["Design elements and composition", "BCcampus", "Chapter 3: visual elements and organization; apply principles in Lab 1A.", "https://opentextbc.ca/graphicdesign/part/chapter-3-design-elements/", "OER"], ["Compositional principles", "BCcampus", "Study contrast, balance, emphasis, rhythm and unity.", "https://opentextbc.ca/graphicdesign/chapter/3-3-compositional-principles-strategies-for-arranging-things-better/", "OER"], ["Concept development & mood boards", "Zoe Hong", "Use the video to translate a brief into a cohesive design direction.", "https://www.youtube.com/watch?v=qUEIBiJby9A", "Video"], ["Communicating Fashion", "University of Minnesota", "Read selectively about aesthetic response and trend research as tools for concept decisions.", "https://open.lib.umn.edu/communicatingfashion/", "OER"]], "theory": [["Visual grammar", "Line, shape, form, scale and texture are building blocks; balance, contrast, rhythm and unity organize them. A dominant element should be legible without competing details."], ["Color theory", "Hue is the color family, value is lightness, and saturation is intensity. Compare analogous and complementary palettes; check value contrast in grayscale."], ["Form follows function", "A product’s dimensions, closure, attachment and weight should support its use. An affordance suggests possible action; a signifier communicates how to act."], ["Design constraints", "A brief specifies the user, use context, functional needs and limits. A decision matrix makes trade-offs explicit, but scores are judgments, not measured truth."]], "assignments": [{ "title": "1A · Composition and silhouette lab", "materials": "Paper, scissors, pencil, ruler, or Figma.", "steps": ["Choose a pouch, bag charm or jewelry piece as your base silhouette.", "Make six 8 × 8 cm compositions: symmetrical, asymmetrical, contrast-led, rhythmic, proportion-led and minimal. Change one principle at a time.", "Photograph or export all six. Ask a peer which element they notice first; annotate how the visual principle affects perception."], "deliver": "Six annotated studies and one revised silhouette.", "success": "Each study isolates a different principle and your revision responds to feedback." }, { "title": "1B · Color and texture lab", "materials": "Colored paper, paint or digital swatches; fabric, yarn or other scraps.", "steps": ["Create three five-color palettes: analogous, complementary and neutral with an accent. Apply each to the same silhouette.", "Make three texture pairings using the same palette. Convert palette images to grayscale to compare value contrast.", "Select one palette and texture pairing. Document two reasons tied to the use context, not just preference."], "deliver": "Three palette cards, three texture studies and selected material direction.", "success": "A coherent palette, readable visual hierarchy and intentional texture choice." }, { "title": "1C · Ergonomics and form lab", "materials": "Cardboard, tape, ruler and a reference accessory.", "steps": ["Choose a specific task, such as opening a pouch or attaching a charm. Measure the object and relevant hand or carrying dimensions.", "Make three full-scale paper models that vary one dimension, handle or closure. Keep the others constant.", "Try the task three times per model; record completion time, errors and comfort rating (1–5). Ask one peer if available. Select or revise a form."], "deliver": "Three models, a test table and annotated dimensions.", "success": "A documented trade-off and at least one evidence-based change; no universal ergonomic claims from a small test." }, { "title": "1D · Capsule concept sprint", "materials": "Sketchbook or Figma, Week 1 experiments.", "steps": ["Write a brief naming the intended customer, use case, three must-haves and a budget/material constraint.", "Sketch 12 concepts. Score them 1–5 on function, manufacturability, coherence and originality; explain your criteria.", "Select three related products, develop color sketches and a concise mood board showing shared motifs and differences."], "deliver": "One brief, 12 sketches, a decision matrix and three selected concepts.", "success": "The three designs serve distinct roles while sharing a visual language." }], "checks": ["Six composition studies", "Three palette and texture experiments", "Three paper form models", "Form test log and revision", "Twelve concepts and decision matrix", "Three-product brief and mood board"], "prompt": "Which design principle changed your product most? What test evidence supports your selected concept?" }, { "title": "Make ideas tangible", "short": "Materials & construction", "color": "#efd9d3", "theme": "Technical design & making", "question": "How do material choices and construction determine a product’s performance?", "intro": "Build a swatch library, practice joints and closures, draft patterns and produce a tested prototype. Choose fabric, beadwork, crochet or another accessible medium.", "output": "Material lab book, construction samples and a refined prototype", "hours": "10", "objectives": ["Compare material properties using repeatable household tests.", "Understand seams, edges, joining, closures and assembly order.", "Draw measured technical views, patterns and bills of materials.", "Build and evaluate a prototype against design requirements."], "lessons": [["Material science", "Compare six material samples under controlled conditions.", "2 h"], ["Construction techniques", "Practice three joints, stitches or fastening methods.", "2 h"], ["Technical drawing and patterns", "Create measured flats and a paper pattern or assembly template.", "2 h"], ["Prototype build", "Assemble one functional product and record build time.", "2.5 h"], ["Performance test and revision", "Repeat use tasks, identify failure points and revise.", "1.5 h"]], "resources": [["Learning About Fabrics 1", "Zoe Hong", "Learn fiber and fabric fundamentals before sampling.", "https://www.youtube.com/watch?v=-B4tfduOQ7w", "Video"], ["Technical Apparel Design", "FIT Library", "Technical specifications, patternmaking and sewing references.", "https://fitnyc.libguides.com/technicaldesign_patternmaking", "Read"], ["Textile Research Lab videos", "Pratt Institute", "Short videos introducing textile properties and material research.", "https://textileresearchlab.pratt.edu/videos", "Video"], ["Make an upcycled bag", "Victoria and Albert Museum / Clara Chu", "Follow an accessory designer’s making process.", "https://www.youtube.com/watch?v=9VxrzFzECRU", "Video"], ["Materials library", "Textile Exchange", "Compare fiber choices and sourcing considerations.", "https://textileexchange.org/materials/", "Read"], ["Beginner hand stitching and seam techniques", "YouTube search", "Choose a demonstration of running stitch, backstitch and edge finishing, or a joining technique for your medium.", "https://www.youtube.com/results?search_query=beginner+hand+sewing+running+backstitch+seam+finishing", "Search"]], "theory": [["Material properties", "Strength, stiffness, drape, stretch, abrasion resistance, weight and surface feel affect performance. Compare specimens of similar size and test conditions."], ["Construction", "A seam joins pieces; seam allowance is extra material beyond a stitch line. Edge finishing helps prevent fraying. Reinforce stress points such as handles and closures."], ["Technical communication", "A flat drawing shows form without perspective. Dimensioned views, tolerances, pattern pieces, hardware and assembly instructions make a design reproducible."], ["Testing and iteration", "Set acceptance criteria before testing, record failures and change one variable at a time. Home tests are comparative screening, not certified safety or durability tests."]], "assignments": [{ "title": "2A · Material performance lab", "materials": "Six scraps of fabric, felt, paper, yarn or other materials; ruler, small weights, cloth.", "steps": ["Cut comparable samples where possible and label each. Record thickness, weight if measurable and surface feel.", "Compare bend, stretch recovery and abrasion (e.g., 20 gentle rubs with the same cloth). For appropriate samples test one water drop and record changes.", "Rate results consistently, photograph before/after and select two candidates for your product."], "deliver": "Six labeled swatches and a test matrix with observations.", "success": "Repeatable conditions, measured results where possible and a justified material selection." }, { "title": "2B · Construction and joining lab", "materials": "Scraps, thread/needle or safe craft adhesive, cord, beads, clasps as appropriate.", "steps": ["Make three joint samples: e.g., running stitch, backstitch and reinforced seam; or knot, crimp and loop for beadwork.", "Create a closure/attachment sample. Test each with the same small load and ten open/close or handling cycles. Stop if a joint fails; never test on a person.", "Record build time, failure point and finish quality. Choose a method and document how to reinforce it."], "deliver": "Three joining samples, one closure sample and comparison log.", "success": "A practical construction choice with a documented failure mode." }, { "title": "2C · Pattern and tech pack lab", "materials": "Ruler, paper, pencil, Figma or Inkscape.", "steps": ["Create dimensioned front, side and back views for the three products. Specify materials, hardware, color, target dimensions and acceptable tolerance.", "For the prototype, draft a full-scale pattern including seam allowance or a component assembly template. Make a paper fit-check mockup.", "Write a numbered assembly sequence and a bill of materials with quantities and units. Revise dimensions after the fit check."], "deliver": "Three concise tech packs and one full-scale pattern or assembly template.", "success": "A second maker could interpret the instructions and reproduce the intended dimensions." }, { "title": "2D · Prototype and performance lab", "materials": "Selected materials, hand tools, phone camera and test log.", "steps": ["Build one functional prototype, noting actual material consumption, labor time and deviations from the tech pack.", "Set three acceptance criteria appropriate to your product (e.g., holds target objects, closure works ten cycles, attachment stays secure under a small load). Test and record results.", "Observe a peer completing a use task if available; revise the highest-priority defect and retest using the same conditions."], "deliver": "One functional prototype, build photos, test log and revision.", "success": "At least one measurable test and a documented iteration. Avoid claims of certified durability." }], "checks": ["Six material swatches and test matrix", "Three construction samples", "Closure and attachment test", "Three tech packs and pattern", "Functional prototype and build log", "Performance test and retest"], "prompt": "What failed first? Which material or construction choice would you change before making another unit?" }, { "title": "Design for the market", "short": "Merchandising strategy", "color": "#e7def0", "theme": "Assortment, retail math & inventory", "question": "How can you plan a product line that balances customer value, cost and stock risk?", "intro": "Learn the commercial foundations of accessory design through a simulated buying budget, costing experiments and an inventory planning lab.", "output": "Cost sheets, product assortment and a buying plan", "hours": "10", "objectives": ["Define target market, positioning, entry/core/hero roles and product hierarchy.", "Distinguish assortment breadth, depth and SKU counts.", "Calculate unit cost, markup, gross margin, revenue and break-even.", "Use sell-through and stock levels to evaluate buying decisions."], "lessons": [["Positioning and product architecture", "Define a customer, price ladder and product roles.", "2 h"], ["Assortment planning", "Build a line sheet and allocate stock under a budget.", "2 h"], ["Cost and margin", "Create a costing sheet with three price scenarios.", "2 h"], ["Buying and inventory", "Simulate sales, markdowns, ending inventory and reorder decisions.", "2 h"], ["Commercial critique", "Evaluate and refine the collection plan.", "2 h"]], "resources": [["Retail Management", "Lumen Learning", "Modules 4, 11 and 12: consumer behavior, merchandise management and pricing.", "https://courses.lumenlearning.com/wm-retailmanagement/", "OER"], ["Merchandise Assortment Options", "Lumen Learning", "Learn breadth, depth and assortment planning.", "https://courses.lumenlearning.com/wm-retailmanagement/chapter/merchandise-assortment-options/", "OER"], ["Inventory Levels", "Lumen Learning", "Study sell-through, weeks of supply and inventory turnover.", "https://courses.lumenlearning.com/wm-retailmanagement/chapter/determining-product-inventory-levels/", "OER"], ["Pricing strategies", "Lumen Learning", "Compare pricing objectives and approaches.", "https://courses.lumenlearning.com/wm-retailmanagement/chapter/pricing-examples-and-pricing-objectives/", "OER"], ["Assortment planning", "Shopify", "Practical retail assortment guidance.", "https://www.shopify.com/enterprise/blog/assortment-planning", "Read"]], "theory": [["Product architecture", "Breadth is the number of product categories; depth is the assortment of choices within a category. A SKU identifies one sellable variant. Entry products invite trial; core products meet regular needs; hero products express the brand."], ["Unit economics", "Unit cost includes materials, direct labor and applicable production costs. Gross margin = (price − cost) ÷ price; markup = (price − cost) ÷ cost. They are not interchangeable."], ["Break-even", "Units to break even = fixed costs ÷ (selling price − variable cost per unit), rounded up. If contribution is zero or negative, there is no finite break-even."], ["Inventory metrics", "For this lab, sell-through = units sold ÷ units available during the period. Ending stock = opening stock + receipts − units sold (ignoring returns and shrinkage). Markdown reduces revenue per unit."]], "assignments": [{ "title": "3A · Positioning and price-ladder lab", "materials": "Week 1 brief, three contemporary comparable products, spreadsheet.", "steps": ["Define the audience and one sentence of positioning. Record three current comparable items, their prices and what customers receive.", "Assign your three products entry, core and hero roles. Create a price ladder and a simple brand guideline (name, palette, voice and motifs).", "Write a product value proposition for each and explain how the line avoids overlap."], "deliver": "Positioning card, price ladder and mini brand guidelines.", "success": "Each product has a clear purpose and its price relationship is justified." }, { "title": "3B · Assortment and buying lab", "materials": "Spreadsheet and Week 2 bill of materials.", "steps": ["List three products, their variants, SKU codes, estimated unit costs, selling prices and quantities.", "Assume a $300 initial inventory budget. Create two alternatives: broader variety versus deeper stock; calculate total purchase cost for each.", "Choose one plan within budget. Explain the stock risks, supplier lead times and which SKUs you would reorder first."], "deliver": "Line sheet and two buying scenarios with a chosen assortment.", "success": "Every SKU has a distinct code; totals reconcile and chosen initial stock costs no more than $300." }, { "title": "3C · Costing and pricing lab", "materials": "Prototype build log and built-in calculator.", "steps": ["Calculate unit cost using actual material consumption and labor minutes × an hourly rate. Add hardware, packaging and applicable production costs.", "Compare three selling prices for each product. Calculate gross profit, markup and gross margin; test the effect of a 15% cost increase.", "Assume $60 fixed launch costs. Estimate break-even units for one product using its variable costs, including any assumed per-sale fees. Justify the final price."], "deliver": "Three cost sheets, scenario table and break-even calculation.", "success": "Correct formulas and transparent assumptions; distinguish gross profit from net profit." }, { "title": "3D · Retail simulation lab", "materials": "Assortment spreadsheet, calculator.", "steps": ["Use your chosen buying plan. Simulate four weeks with no replenishment: sell about 25% of opening inventory in week 1, 20% in week 2, 15% in week 3 and 10% in week 4; round down by SKU and never sell more than stock.", "Apply a 20% markdown in week 4 to one slow-moving SKU. Track units, revenue, cost of goods sold and ending stock.", "Calculate sell-through and gross profit. Compare a no-markdown scenario with the same sales units to isolate price effect; explain what actual demand data you would need to predict uplift."], "deliver": "Four-week stock and sales ledger, performance dashboard and reorder recommendation.", "success": "Stock reconciles each week, margins are calculated correctly and the recommendation follows the simulated results." }], "checks": ["Positioning and price ladder", "Product line sheet with SKU codes", "Two budgeted buying scenarios", "Cost sheets and price sensitivity", "Break-even calculation", "Four-week inventory simulation"], "prompt": "Which SKU contributes most to your strategy? How would your plan change if costs rose or demand was lower than expected?" }, { "title": "Stage your collection", "short": "Visual merchandising", "color": "#eee1bd", "theme": "Display, packaging & photography", "question": "How do you design and test a retail presentation that makes the collection easy to discover and purchase?", "intro": "Experiment with display layouts, packaging structures, product photography and digital shelf design. Build a miniature retail launch and test it.", "output": "Display mockup, packaging prototype, photos and storefront", "hours": "10", "objectives": ["Apply visual hierarchy, focal point, sightlines, negative space and cross-merchandising.", "Prototype packaging with attention to fit, protection, material use and legibility.", "Control light, framing, background and consistent visual direction.", "Use simple comparative tests to improve physical and digital merchandising."], "lessons": [["Retail layout", "Build and compare two miniature planograms.", "2 h"], ["Packaging design", "Prototype two structures and test fit and handling.", "2 h"], ["Product photography", "Run lighting and composition experiments.", "2 h"], ["Digital merchandising", "Design two product grid layouts and a product page.", "2 h"], ["Final critique", "Test the display and storefront, then refine your presentation.", "2 h"]], "resources": [["Retail Management, Module 13", "Lumen Learning", "Retail image, layout and visual merchandising.", "https://courses.lumenlearning.com/wm-retailmanagement/", "OER"], ["Visual Merchandising: Tips, Types & Examples", "Shopify", "Display techniques, focal points and cross-merchandising.", "https://www.shopify.com/blog/visual-merchandising", "Read"], ["Taking product photographs", "Shopify Help Center", "Lighting, backgrounds, framing and smartphone photography.", "https://help.shopify.com/en/manual/products/product-media/product-photography", "Read"], ["Packaging dieline tutorials", "YouTube search", "Choose a simple paper box or sleeve template demonstration.", "https://www.youtube.com/results?search_query=beginner+packaging+design+paper+box+dieline+tutorial", "Search"]], "theory": [["Visual merchandising", "Use a clear focal point and a legible hierarchy. Group complementary items to suggest combinations. Vary display height, preserve negative space and maintain readable prices."], ["Packaging structure", "A dieline shows cut, fold and glue areas. Fit, protection, opening, labeling and material efficiency should be evaluated separately from aesthetics."], ["Photography", "Light direction and diffusion affect shadow and texture. Keep exposure, crop and white balance consistent across product images; show scale and use context."], ["Digital shelf", "Product ordering, thumbnails, price visibility and filters shape discovery. Compare layouts using identical content and record task completion, first choice and errors; small tests are directional."]], "assignments": [{ "title": "4A · Planogram and display lab", "materials": "Cardboard, paper, boxes, products or paper stand-ins, phone camera.", "steps": ["Mark a 60 × 40 cm display area. Make two layouts: hero-centered and category-grouped. Use the same products, signage and space.", "Photograph both from the shopper viewpoint. Ask a peer to identify the focal product, find an entry product and read its price. Record time, errors and observations.", "Revise one layout using accessible reach, legible labels, hierarchy and negative space. Draw top and front views."], "deliver": "Two miniature layouts, test notes and refined planogram.", "success": "Product roles and prices are immediately identifiable; revision is tied to observations." }, { "title": "4B · Packaging structure lab", "materials": "Paper/card, ruler, scissors, tape and prototype.", "steps": ["Measure the product. Draft two packaging options, e.g., sleeve/backing card and folded box. Mark cut and fold lines and make full-scale samples.", "Compare material area, fit, assembly time and ease of opening. Check protection with gentle handling appropriate to the object.", "Choose and refine a structure; add brand, care instructions if needed and readable labeling. Photograph the opening sequence."], "deliver": "Two paper structures, comparison table and final branded package.", "success": "Package fits and can be opened without damaging the product; material trade-offs are documented." }, { "title": "4C · Photography and styling lab", "materials": "Phone camera, window light, white card, colored backdrop.", "steps": ["Shoot the same product with direct and diffused light; compare shadows and texture. Then vary background or crop while holding lighting constant.", "Select a consistent setup and photograph five views: hero, clean product, detail, scale/in-use and styled editorial.", "Create a contact sheet with settings/setup notes and annotate why each final image serves a specific merchandising purpose."], "deliver": "Lighting test contact sheet and five original photographs.", "success": "Clear, consistent imagery with accurate product representation and useful scale cues." }, { "title": "4D · Digital shelf and launch lab", "materials": "Figma or paper wireframes, final images and price ladder.", "steps": ["Make two collection-grid variants using identical products and prices but different product order or hierarchy. Design one product page with dimensions, materials and care.", "Ask two peers, if available, to find a product within a budget and explain the difference between variants. Record completion, errors and preference. If working solo, use a structured walkthrough and label it as such.", "Revise the grid; align your storefront with packaging and physical display. Assemble a compact launch portfolio with evidence from all four weeks."], "deliver": "Two grid variants, one product page, test log and final launch presentation.", "success": "Product information is legible, navigation is clear and revisions address test observations." }], "checks": ["Two planogram variants and test", "Refined physical display mockup", "Two packaging structures and final package", "Lighting experiment contact sheet", "Five original product photographs", "Digital shelf comparison and final storefront"], "prompt": "Which presentation choices made products easier to find or understand? What evidence supports your final launch direction?" }];
+        const criteria = [['Design foundations and experimental method', 15], ['Creativity and originality', 15], ['Technical design skills', 15], ['Materials and prototyping', 15], ['Commercial and merchandising strategy', 15], ['Visual merchandising and branding', 15], ['Portfolio presentation', 10]];
+        const cap = ['Introduction: brand concept and challenge', 'Design brief: customer, constraints and concept selection', 'Design foundations: composition, palette and form experiments', 'Design development: sketches and iterations', 'Material and construction labs: swatches, joints and test data', 'Final collection: illustrations and technical drawings', 'Prototyping: physical prototype and testing insights', 'Merchandise strategy: buying budget, costing and inventory simulation', 'Visual merchandising: comparative packaging and display labs', 'Campaign: photographs and digital storefront', 'Reflection: learning and future opportunities'];
+        const defaults = { version: 'lab-v2', checks: {}, notes: {}, scores: Array(7).fill(0), cost: [4, 3, 1.5, 1, .5, 24, 60], cap: {} }; let state; try { state = { ...defaults, ...JSON.parse(localStorage.getItem('atelier-course-lab-v2') || '{}') } } catch { state = { ...defaults } }; let storageOK = true; function save() { try { localStorage.setItem('atelier-course-lab-v2', JSON.stringify(state)) } catch { storageOK = false } updateProgress() }; const $ = s => document.querySelector(s); const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); const completed = i => weeks[i].checks.filter((_, j) => state.checks[i + '-' + j]).length; const total = weeks.reduce((s, w) => s + w.checks.length, 0); const done = () => weeks.reduce((s, w, i) => s + completed(i), 0); const percent = () => Math.round(done() / total * 100); const navs = [['home', '⌂', 'Overview'], ...weeks.map((w, i) => ['week' + i, '0' + (i + 1), w.short]), ['library', '↗', 'Resource library'], ['capstone', '✳', 'Final portfolio']];
+        function art(i) { let a = ['<path d="M18 58 Q18 21 53 21 Q88 21 88 58" fill="none" stroke="#344c40" stroke-width="3"/><rect x="10" y="47" width="86" height="47" rx="8" fill="#faf5e9" stroke="#344c40" stroke-width="2"/><path d="M10 62 H96 M53 47 V94" stroke="#344c40" stroke-dasharray="3 3"/>', '<rect x="14" y="30" width="61" height="68" rx="4" fill="#fff8ee" stroke="#704c49" transform="rotate(-12 44 64)"/><rect x="38" y="16" width="56" height="73" rx="4" fill="#e1a9a1" stroke="#704c49" transform="rotate(13 66 52)"/><path d="M50 25 L80 85 M46 40 L75 95 M65 19 L91 69" stroke="#fff8ee" stroke-width="2"/>', '<rect x="13" y="25" width="83" height="67" rx="5" fill="#faf7ef" stroke="#665575"/><path d="M26 77 V59 H39 V77 M46 77 V45 H59 V77 M66 77 V33 H79 V77" fill="#ad98c5" stroke="#665575"/><path d="M25 82 H84" stroke="#665575"/>', '<path d="M12 44 H98 V94 H12Z M7 44 L22 22 H87 L103 44" fill="#faf6e7" stroke="#836d3c" stroke-width="2"/><path d="M20 44 V94 M89 44 V94 M30 69 H80 M30 79 H80" stroke="#836d3c"/><rect x="42" y="51" width="25" height="18" rx="4" fill="#d0ad67"/>'][i]; return `<svg viewBox="0 0 110 110" aria-hidden="true">${a}</svg>` }
+        function heroArt() { return `<svg viewBox="0 0 370 320" width="100%" aria-hidden="true"><defs><pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#879c82" opacity=".55"/></pattern></defs><rect width="370" height="320" fill="url(#dots)"/><g transform="rotate(-10 170 146)"><rect x="71" y="46" width="206" height="218" rx="4" fill="#f8f3e5" stroke="#a3ae91"/><path d="M96 79H250 M96 89H175" stroke="#9ea58e"/><path d="M120 149 Q122 98 172 98 Q222 98 224 149" fill="none" stroke="#314d3d" stroke-width="9"/><path d="M107 143 H237 L250 225 Q250 239 236 239 H108 Q94 239 95 225Z" fill="#a9baa1" stroke="#314d3d" stroke-width="2"/><path d="M110 158H234 M116 229H228" stroke="#314d3d" stroke-dasharray="4 4"/><rect x="158" y="187" width="30" height="15" rx="2" fill="#d8c38e" stroke="#314d3d"/></g><g transform="rotate(13 285 212)"><rect x="253" y="135" width="70" height="126" rx="4" fill="#ead5ce" stroke="#a5887e"/><circle cx="288" cy="149" r="7" fill="none" stroke="#9c7867" stroke-width="3"/><path d="M288 158V180" stroke="#9c7867" stroke-width="2"/><g fill="#b39ac4" stroke="#846f91"><circle cx="288" cy="189" r="10"/><circle cx="278" cy="199" r="10"/><circle cx="298" cy="199" r="10"/><circle cx="283" cy="210" r="10"/><circle cx="294" cy="210" r="10"/></g><circle cx="288" cy="201" r="7" fill="#edcc86"/></g><g transform="rotate(8 66 238)"><rect x="37" y="191" width="51" height="84" fill="#eee3bd" stroke="#a48e63"/><path d="M45 199H80 M45 207H80 M45 215H80 M45 223H80 M45 231H80 M45 239H80 M45 247H80 M45 255H80 M45 263H80" stroke="#b9a16e"/></g><path d="M310 52 l4 13 13 4-13 4-4 13-4-13-13-4 13-4Z" fill="#f7f0d9"/><text x="185" y="297" text-anchor="middle" font-size="10" letter-spacing="3" fill="#435844">CONCEPT → COLLECTION</text></svg>` }
+        function progressHTML(i) { return `<div class="bar"><i style="width:${Math.round(completed(i) / weeks[i].checks.length * 100)}%"></i></div><small>${completed(i)} of ${weeks[i].checks.length} deliverables</small>` }
+        function updateProgress() { $('#sidebar').style.width = percent() + '%'; $('#sideprogress').textContent = percent() + '% complete · ' + done() + '/' + total; document.querySelectorAll('[data-progress]').forEach(el => el.innerHTML = progressHTML(+el.dataset.progress)); if ($('#overall')) $('#overall').textContent = percent() + '%'; if ($('#done')) $('#done').textContent = done() + '/' + total; }
+        function res(r) { return `<div class="resource"><span class="type">${r[4]}</span><div><a href="${esc(r[3])}" target="_blank" rel="noopener noreferrer">${esc(r[0])} ↗</a><small> · ${esc(r[1])}</small><p>${esc(r[2])}</p></div></div>` }
+        function frame(content) { return `<div class="top"><span class="eyebrow">Accessory design / Merchandising</span><span class="pill">Lab edition · 4 weeks</span></div>${content}<footer class="foot">Atelier is an independent learning course inspired by published FIT and SCAD curricula, not an affiliated or accredited program. External resources require internet access; labs and tools work locally. This edition uses separate progress storage; old course backups are not compatible. ${storageOK ? 'Progress is saved in this browser when local storage is available.' : 'Browser storage is unavailable; export your progress before closing.'}</footer>` }
+        function home() { let next = weeks.findIndex((w, i) => completed(i) < w.checks.length); if (next < 0) next = 3; return frame(`<section class="hero"><div class="hero-copy"><span class="eyebrow">A four-week practical studio</span><h1>From little things<br>to big ideas.</h1><p>Build practical design skills through 16 structured labs: experiment with form, materials, construction, pricing and retail presentation.</p><button class="btn" onclick="go('week${next}')">${done() ? 'Continue learning' : 'Begin your studio'} →</button></div><div class="hero-art">${heroArt()}</div></section><div class="stats"><div class="card"><small>Overall progress</small><strong id="overall">${percent()}%</strong></div><div class="card"><small>Deliverables complete</small><strong id="done">${done()}/${total}</strong></div><div class="card"><small>Weekly study time</small><strong>10h</strong></div></div><div class="section-head"><div><div class="eyebrow">The curriculum</div><h2>Your four-week studio roadmap</h2></div></div><div class="week-grid">${weeks.map((w, i) => `<article class="card week-card"><div class="tile" style="background:${w.color}"><span class="number">0${i + 1}</span>${art(i)}</div><div class="week-inner"><span class="eyebrow">${w.theme}</span><h3 class="serif" style="font-size:25px">${w.title}</h3><p class="muted">${w.output}</p><div data-progress="${i}">${progressHTML(i)}</div><button class="btn secondary" onclick="go('week${i}')">Open week ${i + 1} →</button></div></article>`).join('')}</div><section class="section grid2"><div class="card"><h3>Inspired by fashion school</h3><p class="muted" style="margin:8px 0">FIT: design, construction, and accessory business development. SCAD: sketching, handbag development, retail buying and visual communication.</p><p><a target="_blank" rel="noopener" href="https://catalog.fitnyc.edu/undergraduate/majors/baccalaureatedegreeprograms/footwearandaccessoriesdesignmajor/">FIT accessory design curriculum ↗</a></p><p><a target="_blank" rel="noopener" href="https://catalog.scad.edu/school-fashion/accessory-design/accessory-design-bfa/">SCAD accessory design curriculum ↗</a></p><p><a target="_blank" rel="noopener" href="https://www.scad.edu/academics/programs/fashion-marketing-and-management/degrees/bfa">SCAD fashion marketing curriculum ↗</a></p></div><div class="card"><h3>Your studio kit</h3><p class="muted" style="margin:8px 0">Sketchbook, pencils, fabric scraps, felt, beads or yarn, scissors, thread, measuring tape, cardboard and a smartphone. Use Figma or Inkscape for drawings, Sheets for planning and Blender if desired.</p><p><b>Suggested materials budget: $0–50.</b> Reuse materials where possible; no industrial equipment is required. The $300 buying budget in Week 3 is a simulation, not a real purchase.</p></div></section><div class="section card"><h3>Final challenge: your own capsule collection</h3><p>Design three coordinated accessories, prototype at least one, create a brand and present the experimental evidence and products in a 15–25 page portfolio.</p><div class="actions"><button class="btn" onclick="go('capstone')">Explore final project →</button><button class="btn secondary" onclick="exportProgress()">Export studio progress</button><label class="btn secondary" style="cursor:pointer">Import progress<input type="file" accept="application/json,.json" onchange="importProgress(this)" hidden></label></div></div>`) }
+        function checklist(i) { return weeks[i].checks.map((t, j) => `<label class="check"><input type="checkbox" ${state.checks[i + '-' + j] ? 'checked' : ''} onchange="state.checks['${i}-${j}']=this.checked;save()"><span>${esc(t)}</span></label>`).join('') }
+        function module(i) { let w = weeks[i]; return frame(`<section class="module-head" style="background:${w.color}"><div><span class="eyebrow">Week 0${i + 1} · ${w.theme} · ${w.hours} hours</span><h1>${w.title}</h1><p>${w.intro}</p></div><span class="number" aria-hidden="true">0${i + 1}</span></section><section class="section card"><div class="eyebrow">Essential question</div><h2 style="font-size:27px;margin:8px 0 15px">${w.question}</h2><h3>Learning objectives</h3><ul class="list">${w.objectives.map(x => `<li>${x}</li>`).join('')}</ul></section><section class="section"><div class="section-head"><h2>Core theory &amp; foundations</h2><span class="pill">Learn → apply</span></div><div class="grid2">${w.theory.map(t => `<article class="card"><h3>${esc(t[0])}</h3><p style="margin-top:8px">${esc(t[1])}</p></article>`).join('')}</div></section><div class="section grid2"><section><div class="section-head"><h2>Study plan</h2></div><div class="card">${w.lessons.map((l, j) => `<div class="lesson"><span class="tag">0${j + 1}</span><div><b>${l[0]}</b><small>${l[1]}</small></div><span class="time">${l[2]}</span></div>`).join('')}</div></section><section><div class="section-head"><h2>Learning library</h2></div><div class="card">${w.resources.map(res).join('')}</div></section></div><section class="section"><div class="section-head"><h2>Studio labs</h2><span class="pill">Make · measure · iterate</span></div>${w.assignments.map(a => `<article class="card assignment"><h3>${esc(a.title)}</h3><p class="muted"><b>Materials / tools:</b> ${esc(a.materials)}</p><ol class="labsteps">${a.steps.map(t => `<li>${esc(t)}</li>`).join('')}</ol><div class="deliver"><b>Deliverable:</b> ${esc(a.deliver)}</div><div class="labcriteria"><b>Success criteria:</b> ${esc(a.success)}</div></article>`).join('')}</section>${i === 1 ? tech() : i === 2 ? merch() + calculator() : i === 3 ? displayGuide() : ''}<section class="section grid2"><div class="card"><h3>Submission checklist</h3><div style="margin:12px 0" data-progress="${i}">${progressHTML(i)}</div>${checklist(i)}</div><div class="card"><h3>Studio journal</h3><p class="muted" style="margin:8px 0">${w.prompt}</p><label class="sr" for="journal">Week ${i + 1} notes</label><textarea id="journal" placeholder="Capture your observations, ideas and next steps…" oninput="state.notes[${i}]=this.value;save();$('#saved').textContent=storageOK?'Saved locally':'Storage unavailable — export progress'">${esc(state.notes[i] || '')}</textarea><div id="saved" class="note-status">Your notes are private to this browser.</div></div></section><div class="actions"><button class="btn secondary" onclick="go('${i ? 'week' + (i - 1) : 'home'}')">← ${i ? 'Previous week' : 'Overview'}</button><button class="btn" onclick="go('${i === 3 ? 'capstone' : 'week' + (i + 1)}')">${i === 3 ? 'Final portfolio' : 'Next week'} →</button></div>`) }
+        function tech() { return `<section class="section card"><h2 style="font-size:28px">Reference: a simple tech pack</h2><div class="grid2" style="margin-top:15px"><svg viewBox="0 0 320 190" width="100%" aria-label="Technical illustration of a zippered utility pouch"><rect x="55" y="44" width="180" height="112" rx="16" fill="#e7def0" stroke="#6f627d" stroke-width="2"/><rect x="62" y="51" width="166" height="98" rx="12" fill="none" stroke="#6f627d" stroke-dasharray="4 4"/><path d="M65 64H225" stroke="#6f627d" stroke-width="5"/><path d="M79 64v16" stroke="#a38a54" stroke-width="5"/><circle cx="247" cy="85" r="10" fill="none" stroke="#a38a54" stroke-width="3"/><path d="M55 35V23H235V35 M45 44H31V156H45" fill="none" stroke="#62685f"/><g fill="#454b42" font-size="11"><text x="145" y="17" text-anchor="middle">100 mm</text><text x="24" y="102" transform="rotate(-90 24 102)" text-anchor="middle">70 mm</text><text x="145" y="179" text-anchor="middle">Front view • illustrative</text><text x="253" y="68">Ring</text></g></svg><div><table><tr><th>Field</th><th>Example</th></tr><tr><td>SKU</td><td>ACC-001</td></tr><tr><td>Dimensions</td><td>100 × 70 × 25 mm</td></tr><tr><td>Outer / lining</td><td>Cotton canvas / cotton</td></tr><tr><td>Hardware</td><td>Zipper, metal key ring</td></tr><tr><td>Color</td><td>Soft lavender</td></tr></table><small>Also include back and side views, seam details, pattern pieces and a bill of materials.</small></div></div></section>` }
+        function merch() { return `<section class="section card"><h2 style="font-size:28px">Reference: assortment planning</h2><p class="muted" style="margin:8px 0">Example capsule with entry, core and hero products. Each sellable color variant is a separate SKU.</p><div class="tablewrap"><table><thead><tr><th>Product</th><th>Role</th><th>Colorways / SKUs</th><th>Units</th><th>Price</th></tr></thead><tbody><tr><td>Bag charm</td><td>Entry</td><td>3</td><td>30</td><td>$12</td></tr><tr><td>Mini pouch</td><td>Core</td><td>2</td><td>20</td><td>$24</td></tr><tr><td>Signature bag</td><td>Hero</td><td>2</td><td>10</td><td>$48</td></tr><tr><td>Total</td><td></td><td>7</td><td>60</td><td>—</td></tr></tbody></table></div></section>` }
+        function calculator() { let labels = ['Materials ($)', 'Labor ($)', 'Hardware ($)', 'Packaging ($)', 'Other unit cost ($)', 'Selling price ($)', 'Target gross margin (%)']; return `<section class="section card"><div class="eyebrow">Interactive studio tool</div><h2 style="font-size:29px;margin:6px 0 16px">Costing & pricing calculator</h2><div class="calc-fields">${labels.map((x, i) => `<label class="field">${x}<input type="number" min="0" ${i === 6 ? 'max="95" step="1"' : 'step="0.01"'} value="${esc(state.cost[i])}" oninput="state.cost[${i}]=Math.max(0,${i === 6 ? 'Math.min(95,Number(this.value)||0)' : 'Number(this.value)||0'});save();calc()"></label>`).join('')}</div><div class="results" id="results" aria-live="polite"></div><p class="muted" style="margin-top:12px;font-size:12px">Gross profit excludes business overhead, marketing, transaction fees and other expenses. Use these estimates to compare scenarios, not as net profit.</p></section>` }
+        const usd = n => n.toLocaleString('en-US', { style: 'currency', currency: 'USD' }); function calc() { if (!$('#results')) return; let c = state.cost.slice(0, 5).reduce((s, n) => s + Number(n), 0), p = Number(state.cost[5]), g = p - c, m = Number(state.cost[6]); $('#results').innerHTML = [['Unit cost', usd(c)], ['Gross profit', usd(g)], ['Gross margin', p > 0 ? (g / p * 100).toFixed(1) + '%' : '—'], ['Markup on cost', c > 0 ? (g / c * 100).toFixed(1) + '%' : '—'], ['Target selling price', usd(c / (1 - m / 100))]].map(x => `<div class="result"><small>${x[0]}</small><strong>${x[1]}</strong></div>`).join('') }
+        function displayGuide() { return `<section class="section card"><h2 style="font-size:28px">Reference: tabletop display</h2><div class="grid2" style="margin-top:12px"><svg viewBox="0 0 320 210" width="100%" aria-label="Top-down layout: hero product in center, entry products left, core products right, checkout at front"><rect x="15" y="12" width="290" height="180" rx="5" fill="#f2ead6" stroke="#b3a385"/><g font-size="11" fill="#37483d" text-anchor="middle"><rect x="95" y="22" width="130" height="25" rx="3" fill="#c8d4bf"/><text x="160" y="39">Brand signage</text><rect x="105" y="58" width="110" height="78" rx="5" fill="#d8c5e5"/><text x="160" y="99">Hero product</text><rect x="25" y="58" width="68" height="78" rx="4" fill="#efd9d3"/><text x="59" y="100">Entry</text><rect x="227" y="58" width="68" height="78" rx="4" fill="#dce6d5"/><text x="261" y="100">Core</text><rect x="104" y="147" width="112" height="32" rx="4" fill="#fffdf8"/><text x="160" y="167">Story / pricing</text><rect x="235" y="149" width="60" height="30" rx="4" fill="#e7def0"/><text x="265" y="168">Checkout</text><text x="160" y="207">Customer approach ↑</text></g></svg><ul class="list"><li>Focal point: highlight the signature product.</li><li>Hierarchy and verticality: vary display heights.</li><li>Repetition: echo colors and motifs.</li><li>Cross-merchandising: group complementary products.</li><li>Negative space: avoid clutter.</li><li>Accessibility: keep products and prices visible and reachable.</li></ul></div></section>` }
+        function library() { return frame(`<div class="eyebrow">Read · Watch · Explore</div><h1 style="font-size:49px;margin:9px 0">Resource library</h1><p class="muted">Free-to-access foundations, practical tutorials, open textbooks and industry guides. OER indicates open educational resources; search links let you choose a category-specific tutorial.</p><div class="searchrow"><input type="search" aria-label="Search resources" placeholder="Search resources or sources…" oninput="filterLibrary()" id="search"><select id="filter" aria-label="Resource type" onchange="filterLibrary()"><option value="">All types</option>${['Read', 'OER', 'Video', 'Search'].map(t => `<option>${t}</option>`).join('')}</select></div><div id="resourceList"></div>`) }
+        function filterLibrary() { let q = ($('#search')?.value || '').toLowerCase(), t = $('#filter')?.value || ''; $('#resourceList').innerHTML = weeks.map((w, i) => { let r = w.resources.filter(a => (!t || a[4] === t) && a.join(' ').toLowerCase().includes(q)); return r.length ? `<section class="card" style="margin-bottom:12px"><h3>Week ${i + 1} · ${w.short}</h3>${r.map(res).join('')}</section>` : '' }).join('') || '<p>No matching resources.</p>' }
+        function capstone() { return frame(`<div class="eyebrow">Capstone / Final presentation</div><h1 style="font-size:51px;margin:9px 0">Your first collection.</h1><p>Present your three-product capsule to an imaginary retail buyer or creative director. Aim for a 15–25 page lookbook, at least one physical prototype and a commercial presentation.</p><section class="section grid2">${[['Everyday Whimsy', 'Playful bag charms, crochet accessories and tactile objects.', '#efd9d3'], ['Functional Living', 'Modular pouches, organizers and everyday utility accessories.', '#dce6d5'], ['Botanical Stories', 'Nature-inspired jewelry, hair accessories and decorative objects.', '#e7def0'], ['Reimagined Materials', 'Accessories made from discarded textiles and repurposed objects.', '#eee1bd']].map(a => `<div class="card" style="background:${a[2]}"><h3 class="serif" style="font-size:25px">${a[0]}</h3><p>${a[1]}</p></div>`).join('')}</section><section class="section card"><h2 style="font-size:29px">Portfolio chapter checklist</h2>${cap.map((c, i) => `<label class="check"><input type="checkbox" ${state.cap[i] ? 'checked' : ''} onchange="state.cap[${i}]=this.checked;save()"><span>${String(i + 1).padStart(2, '0')} · ${c}</span></label>`).join('')}</section><section class="section card"><div class="eyebrow">Studio critique</div><h2 style="font-size:29px;margin:6px 0">Self-assessment</h2><p class="muted">0 = not assessed; 1 = needs significant work; 5 = excellent. Score each criterion using the slider.</p><div class="result" style="margin:14px 0"><small>Weighted score</small><strong id="score"></strong><small id="scorestatus"></small></div>${criteria.map((c, i) => `<div class="score-row"><label for="s${i}">${c[0]} <small>(${c[1]}%)</small></label><div><input id="s${i}" type="range" min="0" max="5" step="1" value="${state.scores[i]}" oninput="state.scores[${i}]=Number(this.value);save();score();$('#sv${i}').textContent=this.value+'/5'"><small id="sv${i}">${state.scores[i]}/5</small></div></div>`).join('')}<div class="actions"><button class="btn secondary" onclick="state.scores=Array(7).fill(0);save();render()">Reset assessment</button><button class="btn" onclick="exportProgress()">Export progress & notes</button></div></section>`) }
+        function score() { if (!$('#score')) return; let n = criteria.reduce((s, c, i) => s + c[1] * state.scores[i] / 5, 0); $('#score').textContent = n.toFixed(0) + ' / 100'; $('#scorestatus').textContent = state.scores.includes(0) ? 'Assessment incomplete' : n >= 90 ? 'Excellent' : n >= 80 ? 'Very good' : n >= 70 ? 'Good — refine selected areas' : n >= 60 ? 'Developing' : 'Further practice needed' }
+        function exportProgress() { let b = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' }), a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'atelier-lab-progress.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000) }
+        async function importProgress(input) { try { let x = JSON.parse(await input.files[0].text()); if (!x || x.version !== 'lab-v2' || typeof x.checks !== 'object' || !Array.isArray(x.scores) || x.scores.length !== 7 || !Array.isArray(x.cost) || x.cost.length !== 7) throw Error(); state = { ...defaults, checks: Object.fromEntries(Object.entries(x.checks).filter(([k, v]) => /^\d-\d$/.test(k) && typeof v === 'boolean')), notes: Object.fromEntries(Object.entries(x.notes || {}).filter(([k, v]) => /^\d$/.test(k) && typeof v === 'string')), scores: x.scores.map(v => Math.max(0, Math.min(5, Number(v) || 0))), cost: x.cost.map((v, i) => Math.max(0, Math.min(i === 6 ? 95 : 1e9, Number(v) || 0))), cap: Object.fromEntries(Object.entries(x.cap || {}).filter(([k, v]) => /^\d+$/.test(k) && typeof v === 'boolean')) }; save(); render(); alert('Progress imported.') } catch { alert('Could not import this file. Choose a Lab Edition Atelier progress JSON export. Original course checklists are not compatible.') } }
+        function go(p) { if (location.hash.slice(1) === p) { render(); window.scrollTo(0, 0) } else location.hash = p } function render() { let p = location.hash.slice(1) || 'home'; if (!navs.some(n => n[0] === p)) p = 'home'; $('#nav').innerHTML = navs.map(n => `<button class="${n[0] === p ? 'active' : ''}" ${n[0] === p ? 'aria-current="page"' : ''} onclick="go('${n[0]}')"><span class="num">${n[1]}</span>${n[2]}</button>`).join(''); $('#main').innerHTML = p === 'home' ? home() : p === 'library' ? library() : p === 'capstone' ? capstone() : module(Number(p.slice(4))); updateProgress(); if (p === 'library') filterLibrary(); calc(); score(); window.scrollTo(0, 0) } window.addEventListener('hashchange', render); render();
+    </script>
+</body>
+
+</html>
